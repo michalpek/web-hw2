@@ -1,1 +1,33 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>michal, may, liem</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/singers-data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
 
+    <header>
+        <h1>זמרי וזמרות השנה</h1>
+
+        <div class="filters-container">
+            <button id="btn-all" class="filter-btn active">כל הזמרים</button>
+            <button id="btn-females" class="filter-btn">זמרות</button>
+            <button id="btn-males" class="filter-btn">זמרים</button>
+            <button id="btn-under-30" class="filter-btn">מתחת לגיל 30</button>
+            <button id="btn-males-over-30" class="filter-btn">זמרים מעל גיל 30</button>
+            <button id="btn-females-over-28" class="filter-btn">זמרות מעל גיל 28</button>
+        </div>
+
+        <p id="filter-status" class="status-text">כל הזמרים והזמרות (8)</p>
+    </header>
+
+    <main>
+        <section id="singers-container"></section>
+    </main>
+
+</body>
+</html>

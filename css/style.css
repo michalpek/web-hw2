@@ -17,7 +17,7 @@ h1 {
     margin-bottom: 15px;
 }
 
-/* עיצוב אזור הכפתורים */
+
 .filters-container {
     display: flex;
     justify-content: center;
@@ -40,7 +40,7 @@ h1 {
     background-color: #ffe6ea;
 }
 
-/* עיצוב הכפתור שנבחר */
+
 .filter-btn.active {
     background-color: #c8102e;
     color: white;
@@ -53,7 +53,7 @@ h1 {
     font-size: 16px;
 }
 
-/* פריסת הכרטיסיות בעזרת Flexbox */
+
 #singers-container {
     display: flex;
     flex-wrap: wrap;
@@ -62,7 +62,7 @@ h1 {
     margin-top: 20px;
 }
 
-/* עיצוב כל כרטיסייה */
+
 .singer-card {
     background-color: white;
     border: 1px solid #d48c96;

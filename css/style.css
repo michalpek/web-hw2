@@ -1,1 +1,111 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
 
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 20px;
+    direction: rtl;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #c8102e;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.filters-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.filter-btn {
+    background-color: #ffffff;
+    color: #333;
+    border: 1.5px solid #c8102e;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.filter-btn:hover {
+    background-color: #fce8eb;
+}
+
+.filter-btn.active {
+    background-color: #c8102e;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.status-text {
+    color: #c8102e;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+#singers-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 20px;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.singer-card {
+    background-color: #ffffff;
+    border: 1px solid #d48c96;
+    border-radius: 10px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.singer-card h2 {
+    color: #1a2b4c;
+    font-size: 1.3rem;
+    margin-bottom: 6px;
+}
+
+.meta-info {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+    width: 100%;
+}
+
+.description {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    text-align: justify;
+    margin-bottom: 15px;
+    flex-grow: 1;
+}
+
+.singer-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: auto;
+}
